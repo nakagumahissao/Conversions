@@ -254,6 +254,7 @@
     <None Include="res\Conversions.rc2" />
   </ItemGroup>
   <ItemGroup>
+    <Image Include="ai-128.ico" />
     <Image Include="icon.ico" />
     <Image Include="icon.png" />
     <Image Include="res\Conversions.ico" />
